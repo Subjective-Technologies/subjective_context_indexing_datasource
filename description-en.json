@@ -1,4 +1,5 @@
 {
+  "description": "Pipeline-stage scaffold intended to build searchable context indexes from upstream artifacts. Current fetch behavior is a placeholder.",
   "domainCategory": "Data & Analytics",
   "subjectiveTechnologyElement": "Pipelines",
   "publisher": "BrainBoost Ltd.",
@@ -9,7 +10,7 @@
     {
       "type": "splitList",
       "title": "Context Indexing",
-      "text": "A Subjective data source for Context Indexing. This data source is currently a skeleton (fetch returns no items).",
+      "text": "Pipeline-stage scaffold intended to build searchable context indexes from upstream artifacts. Current fetch behavior is a placeholder.",
       "image": {
         "src": "/subjective_context_indexing_datasource/icon.svg",
         "alt": "Context Indexing icon"
